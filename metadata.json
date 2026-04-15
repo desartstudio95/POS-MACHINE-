@@ -1,0 +1,6 @@
+{
+  "name": "On-Ramp POS System",
+  "description": "Complete payment system for Android POS terminals with Flutterwave, BitPay, and Trading integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
